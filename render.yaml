@@ -3,10 +3,8 @@ services:
     name: x-pixel-web
     runtime: node
     plan: free
-    buildCommand: yarn install && yarn tsc -b --force && yarn build:web
+    buildCommand: yarn install --production=false && yarn tsc -b --force && yarn build:web
     startCommand: yarn start:web
     envVars:
-      - key: NODE_ENV
-        value: production
       - key: NODE_VERSION
         value: 20.18.0
