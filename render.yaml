@@ -3,7 +3,7 @@ services:
     name: x-pixel-web
     runtime: node
     plan: free
-    buildCommand: yarn install && yarn tsc -b && yarn build:web
+    buildCommand: yarn install && yarn tsc -b --force && yarn build:web
     startCommand: yarn start:web
     envVars:
       - key: NODE_ENV
